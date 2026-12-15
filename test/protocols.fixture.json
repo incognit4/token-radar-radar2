@@ -1,0 +1,7 @@
+[
+ {"slug":"big-pretoken","name":"Big PreToken","category":"Lending","chains":["Ethereum"],"tvl":100000000,"change_7d":5,"mcap":null,"gecko_id":null,"symbol":"-","listedAt":1600000000},
+ {"slug":"small-pretoken","name":"Small PreToken","category":"Dexes","chains":["Base"],"tvl":2000000,"change_7d":-10,"mcap":null,"gecko_id":null,"symbol":null,"listedAt":1700000000},
+ {"slug":"tiny-pretoken","name":"Tiny PreToken","category":"Dexes","chains":["Base"],"tvl":500,"change_7d":0,"mcap":null,"gecko_id":null,"symbol":null,"listedAt":1700000000},
+ {"slug":"live-one","name":"Live One","category":"Lending","chains":["Ethereum"],"tvl":50000000,"change_7d":1,"mcap":25000000,"gecko_id":"live-one","symbol":"LIVE","listedAt":1500000000},
+ {"slug":"some-cex","name":"Binance CEX","category":"CEX","chains":["Ethereum"],"tvl":900000000,"change_7d":0,"mcap":null,"gecko_id":null,"symbol":null,"listedAt":1500000000}
+]
